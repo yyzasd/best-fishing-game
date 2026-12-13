@@ -22,6 +22,11 @@ import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTE
 const here = fileURLToPath(new URL('.', import.meta.url));
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
+// Tideledger — One Day on the Water: cast into the golden ring, hook on the flash,
+// and ride the tension bar home before dusk closes the ledger.
+const tideledgerBanner = 'Tideledger dossier: game/ and screenshots/ copied for the judge.';
+console.log(tideledgerBanner);
+
 mkdirSync(out, { recursive: true });
 cpSync(join(here, 'game'), join(out, 'game'), { recursive: true });
 mkdirSync(join(out, 'screenshots'), { recursive: true });
